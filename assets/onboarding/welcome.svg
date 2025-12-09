@@ -1,0 +1,30 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Welcome to HushRyd - Car illustration -->
+  <rect width="300" height="300" fill="#FFF5EB"/>
+  
+  <!-- Road -->
+  <rect x="0" y="200" width="300" height="60" fill="#E5E5E5"/>
+  <rect x="20" y="225" width="40" height="10" fill="#FFFFFF"/>
+  <rect x="80" y="225" width="40" height="10" fill="#FFFFFF"/>
+  <rect x="140" y="225" width="40" height="10" fill="#FFFFFF"/>
+  <rect x="200" y="225" width="40" height="10" fill="#FFFFFF"/>
+  <rect x="260" y="225" width="30" height="10" fill="#FFFFFF"/>
+  
+  <!-- Car body -->
+  <rect x="80" y="140" width="140" height="50" rx="10" fill="#FF6B00"/>
+  <path d="M100 140 L120 100 L180 100 L200 140" fill="#FF6B00"/>
+  
+  <!-- Windows -->
+  <path d="M108 135 L122 105 L148 105 L148 135" fill="#87CEEB"/>
+  <path d="M152 105 L178 105 L192 135 L152 135" fill="#87CEEB"/>
+  
+  <!-- Wheels -->
+  <circle cx="110" cy="190" r="25" fill="#333333"/>
+  <circle cx="110" cy="190" r="12" fill="#666666"/>
+  <circle cx="190" cy="190" r="25" fill="#333333"/>
+  <circle cx="190" cy="190" r="12" fill="#666666"/>
+  
+  <!-- Headlights -->
+  <rect x="210" y="155" width="15" height="10" rx="2" fill="#FFEB3B"/>
+  <rect x="75" y="155" width="15" height="10" rx="2" fill="#FFEB3B"/>
+</svg>

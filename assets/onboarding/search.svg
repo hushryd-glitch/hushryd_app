@@ -1,0 +1,32 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Find Your Ride - Search/Map illustration -->
+  <rect width="300" height="300" fill="#FFF5EB"/>
+  
+  <!-- Phone outline -->
+  <rect x="75" y="30" width="150" height="240" rx="15" fill="#FFFFFF" stroke="#333333" stroke-width="3"/>
+  <rect x="85" y="50" width="130" height="190" fill="#E8F5E9"/>
+  
+  <!-- Map elements -->
+  <path d="M85 120 L215 120" stroke="#CCCCCC" stroke-width="2"/>
+  <path d="M85 160 L215 160" stroke="#CCCCCC" stroke-width="2"/>
+  <path d="M130 50 L130 240" stroke="#CCCCCC" stroke-width="2"/>
+  <path d="M170 50 L170 240" stroke="#CCCCCC" stroke-width="2"/>
+  
+  <!-- Location pin A -->
+  <circle cx="120" cy="90" r="15" fill="#FF6B00"/>
+  <path d="M120 105 L120 120" stroke="#FF6B00" stroke-width="3"/>
+  <text x="120" y="95" text-anchor="middle" fill="white" font-size="14" font-weight="bold">A</text>
+  
+  <!-- Location pin B -->
+  <circle cx="180" cy="190" r="15" fill="#28A745"/>
+  <path d="M180 175 L180 160" stroke="#28A745" stroke-width="3"/>
+  <text x="180" y="195" text-anchor="middle" fill="white" font-size="14" font-weight="bold">B</text>
+  
+  <!-- Route line -->
+  <path d="M120 105 Q150 140 180 175" stroke="#FF6B00" stroke-width="3" fill="none" stroke-dasharray="8,4"/>
+  
+  <!-- Search icon -->
+  <circle cx="240" cy="60" r="25" fill="#FF6B00"/>
+  <circle cx="235" cy="55" r="12" fill="none" stroke="white" stroke-width="3"/>
+  <line x1="243" y1="63" x2="252" y2="72" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

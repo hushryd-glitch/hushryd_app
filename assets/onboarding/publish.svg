@@ -1,0 +1,39 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Share Your Journey - Publish/Share illustration -->
+  <rect width="300" height="300" fill="#FFF5EB"/>
+  
+  <!-- Car with passengers -->
+  <rect x="60" y="150" width="120" height="45" rx="8" fill="#FF6B00"/>
+  <path d="M75 150 L90 120 L140 120 L155 150" fill="#FF6B00"/>
+  
+  <!-- Windows with people silhouettes -->
+  <rect x="82" y="125" width="25" height="22" rx="3" fill="#87CEEB"/>
+  <rect x="112" y="125" width="25" height="22" rx="3" fill="#87CEEB"/>
+  
+  <!-- Driver silhouette -->
+  <circle cx="94" cy="132" r="6" fill="#333333"/>
+  <rect x="90" y="138" width="8" height="8" fill="#333333"/>
+  
+  <!-- Passenger silhouette -->
+  <circle cx="124" cy="132" r="6" fill="#333333"/>
+  <rect x="120" y="138" width="8" height="8" fill="#333333"/>
+  
+  <!-- Wheels -->
+  <circle cx="90" cy="195" r="20" fill="#333333"/>
+  <circle cx="90" cy="195" r="10" fill="#666666"/>
+  <circle cx="150" cy="195" r="20" fill="#333333"/>
+  <circle cx="150" cy="195" r="10" fill="#666666"/>
+  
+  <!-- Share/Upload arrow -->
+  <circle cx="220" cy="100" r="40" fill="#FF6B00" opacity="0.2"/>
+  <circle cx="220" cy="100" r="30" fill="#FF6B00"/>
+  <path d="M220 80 L220 115" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M208 92 L220 80 L232 92" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Money/Earnings symbols -->
+  <circle cx="240" cy="180" r="20" fill="#28A745"/>
+  <text x="240" y="187" text-anchor="middle" fill="white" font-size="20" font-weight="bold">₹</text>
+  
+  <circle cx="200" cy="200" r="15" fill="#28A745" opacity="0.7"/>
+  <text x="200" y="205" text-anchor="middle" fill="white" font-size="14" font-weight="bold">₹</text>
+</svg>

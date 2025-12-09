@@ -1,0 +1,26 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Travel Safely - Safety/Shield illustration -->
+  <rect width="300" height="300" fill="#FFF5EB"/>
+  
+  <!-- Large shield -->
+  <path d="M150 40 L220 70 L220 150 Q220 220 150 260 Q80 220 80 150 L80 70 Z" fill="#FF6B00"/>
+  <path d="M150 55 L205 80 L205 150 Q205 205 150 240 Q95 205 95 150 L95 80 Z" fill="#FFFFFF"/>
+  
+  <!-- Checkmark inside shield -->
+  <path d="M115 145 L140 170 L185 115" stroke="#28A745" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Verification badge -->
+  <circle cx="230" cy="80" r="25" fill="#28A745"/>
+  <path d="M218 80 L227 89 L242 71" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- 24/7 support icon -->
+  <circle cx="70" cy="230" r="25" fill="#17A2B8"/>
+  <text x="70" y="225" text-anchor="middle" fill="white" font-size="10" font-weight="bold">24/7</text>
+  <text x="70" y="240" text-anchor="middle" fill="white" font-size="8">SUPPORT</text>
+  
+  <!-- Location tracking icon -->
+  <circle cx="230" cy="230" r="25" fill="#FF6B00"/>
+  <circle cx="230" cy="225" r="8" fill="white"/>
+  <path d="M230 233 L230 245" stroke="white" stroke-width="3"/>
+  <circle cx="230" cy="225" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.5"/>
+</svg>
